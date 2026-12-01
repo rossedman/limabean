@@ -1,7 +1,7 @@
 # Node.js: the current LTS, pnpm, Bun and the TypeScript language server.
 [tools]
-node = "24.22.2"
-pnpm = "12.16.1"
-bun = "1.4.4"
+node = "24.23.0"
+pnpm = "12.25.1"
+bun = "1.4.5"
 "npm:typescript" = "7.0.2"
-"npm:typescript-language-server" = "6.0.2"   # for editors and Claude's typescript-lsp
+"npm:typescript-language-server" = "6.1.0"   # for editors and Claude's typescript-lsp

@@ -1,5 +1,5 @@
 # Supply chain: cosign (signing), syft (SBOMs) and grype (vulnerability scans).
 [tools]
-cosign = "3.1.4"
-syft = "1.55.0"
+cosign = "3.1.6"
+syft = "1.57.2"
 grype = "0.120.1"
