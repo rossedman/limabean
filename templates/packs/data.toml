@@ -1,7 +1,7 @@
 # Data: DuckDB, JupyterLab, VisiData and Miller, for exploring data files.
 [tools]
 duckdb = "1.5.6"
-miller = "6.23.1"   # mlr
-"pipx:jupyterlab" = "4.6.6"   # jupyter-lab, installed with uv; with a project's libraries: uv run --with jupyter jupyter lab
-"pipx:visidata" = "3.5"   # vd
-uv = "0.13.10"   # installs jupyterlab and visidata
+miller = "6.25.0"   # mlr
+"pipx:jupyterlab" = "4.7.0"   # jupyter-lab, installed with uv; with a project's libraries: uv run --with jupyter jupyter lab
+"pipx:visidata" = "3.5.1"   # vd
+uv = "0.13.17"   # installs jupyterlab and visidata
